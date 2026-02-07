@@ -1,0 +1,14 @@
+duckdb
+pandas
+numpy
+streamlit
+pydeck
+plotly
+seaborn
+matplotlib
+fpdf
+fastparquet
+pyarrow
+datasets
+requests
+openpyxl
